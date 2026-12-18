@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">日历待办</string>
+    <string name="widget_desc">日历 + 待办，点击日期查看，点条目直接编辑</string>
+    <string name="hint_title">事件</string>
+    <string name="hint_note">备注（可留空）</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+</resources>
